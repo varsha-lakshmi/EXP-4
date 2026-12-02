@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | VARSHA S| **Reg. No.:** |212225040482 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |2/12/26 | **Batch / Section:** |26OD2200 |
 
 ---
 
@@ -53,25 +53,39 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Half wave rectifier without filter
 
-*[ Insert the half wave rectifier without filter circuit diagram here ]*
+
+<img width="1280" height="740" alt="WhatsApp Image 2026-12-02 at 9 59 33 PM" src="https://github.com/user-attachments/assets/4d3a97a5-c061-4915-9005-1f7ee03f6774" />
+
+
 
 **Figure 1:** Half wave rectifier without filter
 
 ### Half wave rectifier with filter
 
-*[ Insert the half wave rectifier with filter circuit diagram here ]*
+
+<img width="1045" height="462" alt="WhatsApp Image 2026-12-02 at 10 00 02 PM" src="https://github.com/user-attachments/assets/a649c03a-7a9d-46bd-958f-35eb334e1187" />
+
+
+
 
 **Figure 2:** Half wave rectifier with filter
 
 ### Full wave bridge rectifier without filter
 
-*[ Insert the full wave bridge rectifier without filter circuit diagram here ]*
+
+<img width="1280" height="669" alt="WhatsApp Image 2026-12-02 at 10 00 44 PM" src="https://github.com/user-attachments/assets/aef9466c-04c1-496e-8697-4b8df3a86a59" />
+
+
 
 **Figure 3:** Full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter
 
-*[ Insert the full wave bridge rectifier with filter circuit diagram here ]*
+
+
+<img width="917" height="526" alt="WhatsApp Image 2026-12-02 at 10 01 01 PM" src="https://github.com/user-attachments/assets/2cce8621-0d1e-416a-bfac-763fe9080efb" />
+
+
 
 **Figure 4:** Full wave bridge rectifier with filter
 
@@ -81,25 +95,37 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 
 ### Half wave rectifier without filter – waveform
 
-*[ Paste the Proteus half wave rectifier without filter waveform screenshot here ]*
+
+<img width="1600" height="817" alt="WhatsApp Image 2026-12-01 at 9 05 26 PM" src="https://github.com/user-attachments/assets/d3869a59-dcb9-4e63-ac25-cdf2a39711b5" />
+
+
 
 **Figure 5:** Proteus waveform – half wave rectifier without filter
 
 ### Half wave rectifier with filter – waveform
 
-*[ Paste the Proteus half wave rectifier with filter waveform screenshot here ]*
+
+<img width="1600" height="817" alt="WhatsApp Image 2026-12-01 at 9 05 26 PM" src="https://github.com/user-attachments/assets/29af0208-c745-44d7-a7ef-ced2ef18cc55" />
+
+
 
 **Figure 6:** Proteus waveform – half wave rectifier with filter
 
 ### Full wave bridge rectifier without filter – waveform
 
-*[ Paste the Proteus full wave bridge rectifier without filter waveform screenshot here ]*
+
+<img width="1600" height="822" alt="WhatsApp Image 2026-12-01 at 9 05 53 PM" src="https://github.com/user-attachments/assets/260a3480-ed34-45af-abe4-265d6943fdeb" />
+
+
 
 **Figure 7:** Proteus waveform – full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter – waveform
 
-*[ Paste the Proteus full wave bridge rectifier with filter waveform screenshot here ]*
+
+<img width="1600" height="822" alt="WhatsApp Image 2026-12-01 at 9 05 53 PM" src="https://github.com/user-attachments/assets/77214fb5-2257-41d7-893e-85144a3fb1cd" />
+
+
 
 **Figure 8:** Proteus waveform – full wave bridge rectifier with filter
 
@@ -139,6 +165,22 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 - **% Regulation = (VNL − VFL) / VFL × 100**
 
 Vm – peak output voltage; Im – peak load current (Im = Vm / RL); RL – load resistance; f – supply frequency (50 Hz); C – filter capacitance; VNL – no-load voltage; VFL – full-load voltage.
+
+##TABULATION 
+
+HALF WAVE RECTIFIER
+
+
+<img width="1280" height="368" alt="WhatsApp Image 2026-12-02 at 10 05 25 PM" src="https://github.com/user-attachments/assets/e014450e-f8b0-40cd-9f01-77b63d6fee53" />
+
+
+
+FULL WAVE RECTIFIER
+
+<img width="1280" height="352" alt="WhatsApp Image 2026-12-02 at 10 05 05 PM" src="https://github.com/user-attachments/assets/f79f21c8-3693-4ab3-8386-b9f739669376" />
+
+
+
 
 ## RESULT
 
